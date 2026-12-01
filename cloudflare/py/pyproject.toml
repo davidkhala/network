@@ -1,6 +1,6 @@
 [project]
 name = "davidkhala.cf"
-version = "0.0.0"
+version = "0.0.1"
 description = "cloudflare"
 readme = "README.md"
 requires-python = ">=3.12"
