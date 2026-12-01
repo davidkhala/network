@@ -1,0 +1,17 @@
+name: cloudflare
+on: push
+
+jobs:
+  py:
+    runs-on: ubuntu-latest
+    environment: cf
+    env:
+      CLOUDFLARE_API_TOKEN: ${{secrets.CLOUDFLARE_API_TOKEN}}
+    steps:
+      - uses: actions/checkout@main
+      - uses: davidkhala/uv-buildpack@main
+        with:
+          working-directory: cloudflare/py
+          test-entry-point: pytest
+          tests: cloudflare/py/tests
+
